@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monkey Typing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game">
+        <h1>Monkey Typing</h1>
+        <p>Type the word shown below before the time runs out.</p>
+
+        <section class="scores">
+            <p>Time: <span id="time">30</span></p>
+            <p>Score: <span id="score">0</span></p>
+        </section>
+
+        <h2 id="wordDisplay">Press Start to begin</h2>
+        <input id="wordInput" type="text" placeholder="Type the word here" disabled>
+        <p id="feedback">You have 30 seconds. Good luck!</p>
+
+        <button id="startButton" type="button">Start Game</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
